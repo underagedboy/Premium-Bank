@@ -4,6 +4,26 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Bank Account Management System (C)
+
+A premium terminal-based bank account management app written in pure C.
+
+- **Source**: `bank.c` (single file)
+- **Makefile**: `Makefile`
+- **Compile**: `make` or `gcc -Wall -Wextra -std=c11 -O2 -o bank bank.c`
+- **Run**: `./bank`
+- **Data files** (auto-created): `accounts.dat`, `transactions.dat`
+
+### Features
+- Glassmorphism-inspired ANSI UI with Unicode box-drawing characters
+- Arrow key navigation + number key shortcuts
+- Animated welcome screen with ASCII art logo and loading spinner
+- Create, deposit, withdraw, balance check, view details, delete account
+- Masked password input, 3-attempt lockout
+- Per-account transaction history in binary file
+- Color-coded feedback (green=success, red=error, cyan=info)
+- Cross-platform: Linux, macOS, Windows (GCC)
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

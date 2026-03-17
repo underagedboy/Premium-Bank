@@ -1,0 +1,139 @@
+High-End Prompt (Use This Directly)
+
+Build a premium Bank Account Management System in pure C that runs in the terminal but visually mimics a modern glassmorphic application UI with smooth interactions and advanced UX.
+
+⸻
+
+🚫 Hard Constraints
+	•	Language strictly: C only
+	•	Must compile with: GCC
+	•	No external frameworks or languages
+	•	Cross-platform (Windows + Linux + Mac)
+	•	Use only standard libraries + ANSI escape codes for UI
+
+⸻
+
+🎯 UI/UX Requirements (Top Priority – Non-Negotiable)
+
+Design a glassmorphism-inspired terminal UI system:
+	•	Use ANSI escape codes for:
+	•	Colors (cyan, blue, white, grey)
+	•	Background tint simulation
+	•	Bold + dim text contrast
+	•	Layout:
+	•	Centered UI panels
+	•	Equal padding and margins
+	•	Clean alignment
+	•	Card-style sections for content
+	•	Components:
+	•	Rounded-style boxes using Unicode (╭ ╮ ╰ ╯ │ ─)
+	•	Button-like menu options
+	•	Highlight selected option
+
+⸻
+
+⚡ Interaction System
+	•	Implement arrow key navigation (↑ ↓) for menu
+	•	Highlight current selection dynamically
+	•	Press Enter to select
+	•	Fallback: number input if arrow keys fail
+
+⸻
+
+✨ Animations (Must Include)
+	•	Animated welcome screen
+	•	Loading spinner (| / - \)
+	•	Smooth menu transitions (simulate using delays)
+	•	Fade-in effect using progressive rendering
+
+⸻
+
+🧠 Core Features
+	1.	Create Account
+	2.	Deposit Money
+	3.	Withdraw Money
+	4.	Check Balance
+	5.	View Account Details
+	6.	Delete Account
+	7.	Exit
+
+⸻
+
+🗂 Data Handling
+	•	Use struct for account
+	•	Fields:
+	•	Auto-generated Account Number
+	•	Name
+	•	Password
+	•	Balance
+	•	File handling:
+	•	fopen, fwrite, fread
+	•	Persistent storage (accounts.dat)
+
+⸻
+
+🔐 Security Layer
+	•	Password protection required
+	•	Mask password input using getch() (show *)
+	•	Limit invalid login attempts
+
+⸻
+
+📊 Advanced Features (Must Add)
+	•	Transaction history per account (store in file)
+	•	Display history in formatted panel
+	•	Prevent:
+	•	Negative transactions
+	•	Over-withdrawal
+
+⸻
+
+🎨 UX Feedback System
+	•	Success messages → Green
+	•	Errors → Red
+	•	Info → Cyan
+	•	Use consistent styling across system
+
+⸻
+
+🧱 Architecture Requirements
+	•	Fully modular functions:
+	•	UI rendering
+	•	Input handling
+	•	File operations
+	•	Business logic
+	•	Clean, readable, non-spaghetti code
+	•	Proper comments for logic blocks
+
+⸻
+
+🧪 Edge Case Handling
+	•	Invalid inputs (letters instead of numbers)
+	•	Empty files
+	•	File not found
+	•	Incorrect password
+	•	Duplicate operations
+
+⸻
+
+📦 Output Expectation
+	•	Single .c file OR structured multi-file project
+	•	Runs directly after compilation
+	•	Feels like a real application inside terminal
+	•	Smooth, responsive, visually appealing
+
+⸻
+
+💼 Positioning Statement (Important)
+
+The final output should not feel like a college CLI project.
+It must feel like a premium terminal-based product UI, similar to tools like:
+	•	modern CLI dashboards
+	•	interactive terminal apps
+
+⸻
+
+🚀 Optional Stretch (If AI is capable)
+	•	Mouse support (optional)
+	•	Sound feedback (beep)
+	•	Theme switching (dark/light)
