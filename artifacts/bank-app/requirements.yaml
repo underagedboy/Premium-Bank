@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "For sleek page transitions and modal animations"
+  "react-hook-form": "For robust form state management"
+  "@hookform/resolvers": "For Zod validation integration"
+  "zod": "For schema validation on the client side"
+  "clsx": "For conditional class joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "date-fns": "For formatting transaction timestamps beautifully"
+  "lucide-react": "For sleek icons"
+
+images:
+  - path: "artifacts/bank-app/public/images/bg-abstract.png"
+    description: "Premium abstract dark background with deep blue, slate, and subtle cyan glowing neon light leaks, very dark and professional, suitable for a financial dashboard, high quality, 8k resolution"
+    aspect_ratio: "16:9"
+  - path: "artifacts/bank-app/public/images/hero-card.png"
+    description: "A sleek, translucent black glass credit card floating with a glowing cyan edge, highly detailed 3D render, dark background"
+    aspect_ratio: "16:9"
+
+notes:
+  - "Using @workspace/api-client-react for generated API hooks."
+  - "App uses a custom auth context since auth is per-request via account number and password."
+  - "Balance is fetched freshly on dashboard mount via public GET endpoint."

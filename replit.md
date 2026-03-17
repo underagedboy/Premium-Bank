@@ -4,7 +4,18 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
-## Bank Account Management System (C)
+## Web App: Premium Bank (React + Vite + Express + PostgreSQL)
+
+Full-stack bank account management web app at preview path `/`.
+
+- **Frontend**: `artifacts/bank-app/` — React + Vite + Tailwind dark glassmorphism
+- **Backend**: `artifacts/api-server/` — Express 5, routes at `/api/accounts`
+- **Database**: PostgreSQL via Drizzle ORM (`lib/db/src/schema/accounts.ts`)
+- **Pages**: Landing, Create Account, Login, Dashboard, Transactions, Delete Account
+
+---
+
+## C Terminal App: Bank Account Management System (C)
 
 A premium terminal-based bank account management app written in pure C.
 
